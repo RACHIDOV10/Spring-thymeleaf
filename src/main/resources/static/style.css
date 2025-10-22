@@ -1,0 +1,113 @@
+/* style.css */
+
+/* Général pour le body */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Titres */
+h2 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Table */
+table {
+    width: 80%;
+    margin: 0 auto 20px auto;
+    border-collapse: collapse;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    background-color: #fff;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #007bff;
+    color: white;
+}
+
+/* Lignes du tableau */
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Boutons */
+a, input[type="submit"] {
+    text-decoration: none;
+    padding: 8px 16px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+/* Edit */
+a[href*="/edit/"] {
+    background-color: #28a745; /* vert */
+    color: white;
+}
+
+a[href*="/edit/"]:hover {
+    background-color: #218838;
+}
+
+/* Delete */
+a[href*="/delete/"] {
+    background-color: #dc3545; /* rouge */
+    color: white;
+}
+
+a[href*="/delete/"]:hover {
+    background-color: #c82333;
+}
+
+/* Add User */
+a[href="/signup"], input[type="submit"] {
+    background-color: #17a2b8; /* bleu clair */
+    color: white;
+}
+
+a[href="/signup"]:hover, input[type="submit"]:hover {
+    background-color: #138496;
+}
+
+/* Formulaire */
+form {
+    width: 40%;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+span {
+    color: red;
+    font-size: 0.9em;
+}
